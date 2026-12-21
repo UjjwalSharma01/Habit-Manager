@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ClockLight" parent="@android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">@color/daymark_blue</item>
+        <item name="android:colorPrimary">@color/daymark_blue</item>
+    </style>
+    <style name="ClockDark" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">#459AFF</item>
+        <item name="android:colorPrimary">#18589E</item>
+    </style>
+</resources>
